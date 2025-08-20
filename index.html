@@ -1,24 +1,253 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
+
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Playbook - Preescolar Sesión 21 de 22</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
+<header>
+<h1><span class="book-icon">📋</span> <strong>Playbook Sesión 21 de 22 Kínder</strong></h1>
+<div class="header-widgets">
+<div class="timer-container">
+<span id="timer">⏱️ 00:00</span>
+<button id="startStop">Start</button>
+<button id="reset">Reset</button>
+</div>
+<div class="theme-toggle">
+<i class="fas fa-sun"></i>
+<label class="switch">
+<input type="checkbox" id="theme-toggle-input">
+<span class="slider round"></span>
+</label>
+<i class="fas fa-moon"></i>
+</div>
+</div>
+</header>
+<div class="main-container">
+<aside class="activity-list">
+<h2>Actividades</h2>
+<ul>
+<li><a href="#activity-0">📝</a></li>
+<li><a href="#activity-1">1</a></li>
+<li><a href="#activity-2">2</a></li>
+<li><a href="#activity-3">3</a></li>
+<li><a href="#activity-4">4</a></li>
+</ul>
+<div class="sidebar-info">
+<p>💡 Cada actividad está diseñada para ser lúdica y captar la atención de los más pequeños.</p>
+<p>⏱️ Los tiempos son una guía. Sé flexible y adáptate al ritmo del grupo.</p>
+</div>
+</aside>
+<main class="content">
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+<button id="toggle-dialogues">Mostrar todos los diálogos</button>
+<div class="activity-card" id="activity-0">
+<h2><span class="book-icon">📝</span> De un Vistazo: Misión: ¡La Gran Celebración de Pequeños Genios y sus Creaciones!</h2>
+<p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para esta aventura de aprendizaje.</p>
+<div class="overview-table-container">
+<table>
+<thead>
+<tr>
+<th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+<th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<strong>Objetivos de Aprendizaje:</strong>
+<ul>
+<li>Dialogar sobre lo aprendido durante el curso.</li>
+<li>Recibir reconocimiento por su esfuerzo y creatividad.</li>
+<li>Consolidar una actitud positiva hacia la tecnología y la creación.</li>
+</ul>
+<strong>Secuencia Didáctica de la Misión:</strong>
+<ul>
+<li>⚡ Actividad 1: Bienvenida y Calentamiento Cerebral</li>
+<li>⚡ Actividad 2: Planteamiento del Reto y Cuento</li>
+<li>⚡ Actividad 3: ¡Manos a la Obra! (Actividad Principal)</li>
+<li>⚡ Actividad 4: Puesta en Común y Cierre de la Misión</li>
+</ul>
+<strong>Entregable Clave:</strong>
+<ul>
+<li>Expresión clara de al menos una experiencia o concepto memorable del programa.</li>
+<li>Creación de un dibujo que represente su momento favorito o aprendizaje clave del curso.</li>
+<li>Participación entusiasta y receptiva en la ceremonia de reconocimiento.</li>
+</ul>
+</td>
+<td>
+<strong>Materiales Específicos:</strong>
+<ul>
+<li>Insignias o diplomas de "Pequeño Creador".</li>
+<li>Proyectos de la galería.</li>
+<li>Fotos de las clases anteriores (opcional).</li>
+<li>Hojas de papel y crayolas/lápices de colores.</li>
+</ul>
+<strong>Preparación Previa para ESTA Sesión:</strong>
+<ol>
+<li><strong>Revisión de Materiales:</strong> Asegurar que todos los materiales estén completos, limpios y listos para ser repartidos.</li>
+<li><strong>Preparación del Espacio:</strong> Organizar el aula para facilitar la actividad (círculo en el suelo, mesas de trabajo, espacio para moverse).</li>
+<li><strong>Familiarización:</strong> Leer el playbook completo para entender el flujo narrativo, los diálogos y las transiciones. Tener clara la historia o el reto que se presentará.</li>
+</ol>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="activity-card" id="activity-1">
+<h2>⚡ Actividad 1: ¡Bienvenida a la Fiesta de los Genios! ⏰ 5 min</h2>
+<p>Preparamos nuestras mentes y corazones para recordar todas las aventuras y aprendizajes de este increíble viaje.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: El Saludo de los Super-Inventores ⏰ 3 min</h3>
+<p>Recibe a los niños con entusiasmo. Organízalos en un círculo para una bienvenida cálida y energética. (Proyectar Diapositiva 1: "¡Bienvenidos, Pequeños Creadores!").</p>
+<p><strong>Instrucción para el maestro:</strong> Asegúrate de que todos estén cómodos y puedan verte y escucharte bien. Usa un tono de voz alegre y expectante para contagiar la emoción del día. Si es posible, reproduce una canción de bienvenida o un jingle del curso para crear un ambiente familiar y divertido.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Hola, hola, super-inventores y genios creativos! ¡Qué emoción verlos hoy! ¡Miren qué día tan especial tenemos! (Proyectar Diapositiva 1). Hoy es un día para celebrar todo lo increíble que hemos aprendido y creado juntos. ¡Es nuestra gran fiesta de los pequeños creadores! ¿Están listos para la diversión?</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Nuestro Gran Motivo de Celebración ⏰ 2 min</h3>
+<p>Explica brevemente la razón de ser de esta última sesión: celebrar su esfuerzo, creatividad y todo lo que han logrado. (Proyectar Diapositiva 2: "Celebramos tu Talento y Esfuerzo").</p>
+<p><strong>Instrucción para el maestro:</strong> Conecta la celebración con el esfuerzo y la curiosidad de los niños a lo largo del curso. Hazles sentir que son parte de algo grande y especial. Menciona su rol como "inventores, programadores y pensadores" para reforzar los objetivos del programa.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Sí, hoy es un día de celebración porque ustedes son unos campeones! (Proyectar Diapositiva 2). Han trabajado muchísimo, han sido muy curiosos, han creado cosas maravillosas y han aprendido un montón. ¡Se han convertido en verdaderos expertos en tecnología, invención y creatividad! Hoy vamos a recordar todas esas aventuras y a celebrar a cada uno de ustedes. ¡Prepárense para un día lleno de recuerdos y mucha alegría!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-2">
+<h2>⚡ Actividad 2: El Viaje Mágico de Nuestros Recuerdos ⏰ 10 min</h2>
+<p>Nos sumergimos en una aventura de recuerdos, reviviendo las misiones más emocionantes del curso.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: El Círculo Mágico de la Memoria y las Fotos de Nuestras Aventuras ⏰ 5 min</h3>
+<p>Sentados en círculo, muestra fotos de las clases anteriores (si las tienes) o menciona verbalmente las unidades y actividades clave del curso. (Proyectar Diapositiva 3: "Nuestras Aventuras Pasadas" con un collage de fotos o imágenes representativas de las unidades). Haz preguntas abiertas para invitar a los niños a recordar y compartir.</p>
+<p><strong>Instrucción para el maestro:</strong> Guía la conversación. Si no tienes fotos, puedes usar imágenes genéricas que representen los temas (un robot, un patrón, un juego, un circuito). Anima a los niños a levantar la mano y compartir sus recuerdos libremente.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Equipo, listos para un viaje en nuestra máquina del tiempo! ¡Vamos a recordar todas esas misiones padrísimas que hicimos! (Proyectar Diapositiva 3). Miren estas fotos, ¿se acuerdan cuando éramos cazadores de máquinas, buscando robots por todos lados? ¡O cuando dibujamos patrones y creamos arte con la tecnología! ¿Qué tal cuando fuimos ingenieros y construimos torres altísimas con bloques? ¡Cuéntenme, qué ven en estas fotos que les trae un recuerdo divertido!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: ¡Mi Momento Favorito del Curso! ⏰ 5 min</h3>
+<p>Después de repasar algunas unidades, invita a los niños a pensar en su actividad o concepto favorito. (Proyectar Diapositiva 4: "Mi Parte Favorita" con iconos o nombres de las unidades/temas principales). Dales un momento para reflexionar y luego pide a algunos voluntarios que compartan su momento más memorable.</p>
+<p><strong>Instrucción para el maestro:</strong> Asegúrate de que todos tengan la oportunidad de pensar. Si algunos son tímidos, puedes preguntarles directamente sobre algo específico que recuerdes que les gustó. Ej. "¿Recuerdas cuando hicimos el juego de los robots, [Nombre del Niño/a]? ¿Te gustó esa parte?" Valida todas las respuestas y elogia su capacidad de recordar y expresar.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Wow, cuántos recuerdos increíbles! Ahora, piensen muy bien: de todo, todo lo que hicimos en nuestras clases, ¿qué fue lo que más, más, más les gustó de esta súper aventura? (Proyectar Diapositiva 4). ¿Fue un robot que construimos? ¿Un juego que programamos? ¿Un dibujo digital que creamos? ¿Tal vez cuando aprendimos a ordenar secuencias? ¡Quiero escuchar sus historias! ¿Quién quiere compartir cuál fue su parte favorita?</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-3">
+<h2>⚡ Actividad 3: Mi Gran Obra Maestra del Recuerdo ⏰ 10 min</h2>
+<p>Cada pequeño genio plasmará en papel su momento favorito de esta aventura de aprendizaje.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Preparando Nuestra Galería Personal: La Idea ⏰ 2 min</h3>
+<p>Reparte una hoja de papel y crayolas o lápices de colores a cada niño. Explica la actividad de forma clara y motivadora. (Proyectar Diapositiva 5: "Dibuja Tu Momento Favorito" con un ejemplo sencillo de un dibujo de 'algo favorito' o un espacio en blanco para inspirar la creatividad).</p>
+<p><strong>Instrucción para el maestro:</strong> Asegúrate de que cada niño tenga sus materiales. Refuerza la idea de que es su "momento favorito" y que no hay respuestas incorrectas, solo expresiones únicas. Invita a la creatividad y a usar muchos colores.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Súper artistas del mañana, a sus puestos! Ahora que recordamos tantas cosas geniales, ¡es hora de que cada uno cree su propia obra de arte! Les voy a dar una hoja y crayolas. (Proyectar Diapositiva 5). Piensen muy bien: de todo, todo lo que hicimos en nuestras clases, ¿qué fue lo que más les emocionó? ¿Fue un robot, un juego, un dibujo, una idea? ¡Dibújenlo con todo su corazón! ¡Manos a la obra, pequeños Picassos de la tecnología!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Creando Nuestro Momento Favorito con Color ⏰ 8 min</h3>
+<p>Supervisa la actividad, ofreciendo ayuda si es necesario. Anima a los niños a ser creativos y a hablar sobre lo que están dibujando. Recuérdales que no hay dibujos 'malos', solo expresiones únicas. (Proyectar Diapositiva 6: "¡Deja Volar tu Imaginación!" con imágenes inspiradoras de niños dibujando o creando).</p>
+<p><strong>Instrucción para el maestro:</strong> Circula por el aula, haciendo preguntas individuales como: "¿Qué estás dibujando ahí, [Nombre del Niño/a]? ¡Se ve genial! ¿Por qué te gustó tanto esa actividad?". Ofrece ánimo y refuerzo positivo constantemente. Asegúrate de que todos estén trabajando y divirtiéndose.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Wow, qué dibujos tan increíbles están saliendo! ¡Veo tanta imaginación! (Proyectar Diapositiva 6). ¿Qué están dibujando por ahí, campeones? ¡Cuéntenme la historia detrás de su dibujo! Recuerden, cada trazo es una parte de su gran aventura. ¡Usemos todos los colores para que sea súper especial! Si necesitan ayuda o quieren compartir una idea, ¡aquí estoy para escucharlos!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-4">
+<h2>⚡ Actividad 4: La Gran Ceremonia de los Pequeños Creadores ⏰ 15 min</h2>
+<p>Celebramos el esfuerzo, la creatividad y el increíble viaje de aprendizaje de cada niño, reconociéndolos como los verdaderos genios que son.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Compartiendo Nuestras Joyas y Talentos ⏰ 5 min</h3>
+<p>Invita a algunos niños (voluntarios o seleccionados previamente si hay tiempo) a mostrar sus dibujos y compartir brevemente lo que representaron. (Proyectar Diapositiva 7: "Nuestra Galería de Genios" con un fondo festivo o un marco para la presentación de dibujos). Asegúrate de elogiar el esfuerzo de todos y la originalidad de sus ideas.</p>
+<p><strong>Instrucción para el maestro:</strong> Modera las participaciones para que el tiempo sea equitativo. Haz preguntas abiertas para que los niños describan su dibujo y la experiencia que representa. Ej. "¿Qué te hace sentir este dibujo? ¿Por qué fue tu momento favorito?" Anima a los demás a aplaudir a sus compañeros.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Qué maravilla de dibujos! ¡Nuestra galería de recuerdos está quedando fantástica! (Proyectar Diapositiva 7). ¿Quién quiere ser el primero en mostrarnos su obra maestra y contarnos qué fue lo que más le gustó? ¡No se preocupen, si el tiempo nos lo permite, todos tendrán la oportunidad de brillar! ¡Cada dibujo es una joya única y especial, justo como ustedes!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: ¡El Momento de Brillar! La Ceremonia de Reconocimiento ⏰ 8 min</h3>
+<p>Prepara las insignias o diplomas. Con un tono solemne y alegre, llama a cada niño por su nombre. Al entregar el reconocimiento, di algo positivo y específico sobre su participación o algún logro durante el curso. Asegúrate de que cada niño se sienta especial y reconocido.</p>
+<p><strong>Instrucción para el maestro:</strong> Ten a mano una lista con los nombres de los niños y una pequeña nota mental (o escrita) sobre algo específico de cada uno (ej. "su creatividad con los robots", "su paciencia para los patrones", "su entusiasmo al resolver problemas"). Mantén contacto visual y una sonrisa. Anima a los demás niños a aplaudir después de cada entrega. Esto es clave para la consolidación de los objetivos y el reconocimiento del esfuerzo individual.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Atención, atención, pequeños genios! Ha llegado el momento más emocionante de nuestra misión. ¡Es la hora de celebrar a cada uno de ustedes por ser tan curiosos, valientes y creativos! ¡Son unos verdaderos artistas, inventores y pensadores! Ahora, voy a ir llamando a cada uno de ustedes para entregarles su reconocimiento especial de "Pequeño Creador".</p>
+<p class="dialogue assistant">¡[Nombre del Niño/a]! ¡Ven aquí, campeón/a! ¡Recuerdo tu increíble robot con ruedas gigantes, siempre listo para explorar! ¡Eres un/a programador/a estrella! ¡Felicidades!</p>
+<p class="dialogue assistant">¡[Siguiente Nombre del Niño/a]! ¡Tu creatividad al dibujar patrones era asombrosa! ¡Siempre tenías una idea nueva y tus colores eran fantásticos! ¡Muy bien hecho!</p>
+<p class="dialogue assistant">*(Continúa con cada niño, personalizando el mensaje con un logro o característica positiva observada durante el curso. Por ejemplo: "tu entusiasmo al armar circuitos", "tu paciencia al seguir instrucciones", "tu habilidad para trabajar en equipo", "tus ideas brillantes en cada reto").*</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 3: ¡El Gran Aplauso Final y Felicitación! ⏰ 2 min</h3>
+<p>Una vez que todos los niños hayan recibido su reconocimiento, lidera un gran aplauso colectivo y un mensaje final de felicitación. (Proyectar Diapositiva 8: "¡Felicidades, Pequeños Creadores! Misión Cumplida!" con confeti y elementos festivos).</p>
+<p><strong>Instrucción para el maestro:</strong> Crea un ambiente de celebración final. Puedes pedirles que levanten sus diplomas/insignias o que hagan una pose de "superhéroe creador". Asegúrate de que el cierre sea positivo y memorable, dejando una impresión duradera de logro y alegría.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Felicidades, misión cumplida, pequeños creadores! ¡Son lo máximo! (Proyectar Diapositiva 8). ¡Un aplauso enorme para todos ustedes! ¡Han hecho un trabajo espectacular en este curso! ¡Recuerden siempre que son unos genios creativos y que pueden lograr todo lo que se propongan! ¡Sigan explorando, inventando y divirtiéndose! ¡Bravo, bravo, bravo!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<script src="script.js"></script>
 </body>
-
 </html>
